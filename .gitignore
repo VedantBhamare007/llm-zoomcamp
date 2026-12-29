@@ -1,0 +1,28 @@
+.venv
+.env
+faq.db*
+*.db
+*.db-shm
+*db-wal
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated databases
+*.db
+*.db-shm
+*.db-wal
+
+# Miscellaneous
+*.log
+.DS_Store

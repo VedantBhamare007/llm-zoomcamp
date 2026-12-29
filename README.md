@@ -1,1 +1,97 @@
-# llm-zoomcamp
+# LLM Zoomcamp 2026
+
+My hands-on implementations and learning journey through
+the LLM Zoomcamp by DataTalks.Club.
+
+The project focuses on building practical LLM applications,
+Retrieval-Augmented Generation (RAG), agentic workflows,
+retrieval systems and AI engineering.
+
+## Course Progress
+
+| Module | Status |
+|--------|--------|
+| Module 1 - Agentic RAG | Completed |
+| Module 2 - Retrieval and Search | Upcoming |
+
+## Module 1 - Agentic RAG
+
+### Topics Covered
+
+- Retrieval-Augmented Generation (RAG)
+- Keyword search with Minsearch
+- Prompt engineering
+- LLM API integration
+- Token usage and cost estimation
+- Persistent RAG with SQLite
+- Function calling
+- Agentic loops
+- Conversation memory
+- Document chunking
+- ToyAIKit agent framework
+
+### Technology Stack
+
+- Python
+- Jupyter Notebook
+- Groq API
+- GPT-OSS-120B
+- OpenAI Python SDK
+- Minsearch
+- SQLite
+- ToyAIKit
+- uv
+
+### Project Files
+
+| File | Description |
+|------|-------------|
+| notebook.ipynb | RAG fundamentals and experiments |
+| agents.ipynb | Function calling and agentic workflows |
+| persistent_rag.ipynb | Persistent RAG implementation |
+| persistent_rag_ingest.ipynb | Data ingestion for persistent RAG |
+| rag_cleaned.ipynb | Simplified RAG implementation |
+| rag_helper.py | Reusable RAG helper |
+| ingest.py | Data ingestion script |
+| pyproject.toml | Project dependencies |
+| uv.lock | Dependency lock file |
+
+## Personal Adaptations
+
+The original course examples use OpenAI models.
+My implementations use Groq and GPT-OSS-120B where compatible.
+
+Adaptations include:
+
+- OpenAI-compatible Groq API integration
+- Model-specific token cost estimation
+- Handling reasoning items in API responses
+- Robust function-call extraction
+- Agentic loop iteration limits
+
+## Getting Started
+
+Install dependencies:
+
+    uv sync
+
+Copy the environment template:
+
+    cp .env.example .env
+
+Add your Groq API key to the .env file.
+
+Open the notebooks using Jupyter or VS Code.
+
+## Acknowledgements
+
+Based on the LLM Zoomcamp curriculum by DataTalks.Club.
+
+Course:
+https://datatalks.club/courses/llm-zoomcamp
+
+Official repository:
+https://github.com/DataTalksClub/llm-zoomcamp
+
+This repository documents my personal learning journey
+and implementations.

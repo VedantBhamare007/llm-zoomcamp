@@ -1,0 +1,26 @@
+[project]
+name = "llm-zoomcamp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Vedant Bhamare", email = "94746248+VedantBhamare007@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "gitsource>=0.0.5",
+    "jupyter>=1.1.1",
+    "minsearch>=0.2.0",
+    "openai>=3.76.1",
+    "python-dotenv>=1.2.5",
+    "requests>=2.34.2",
+    "sqlitesearch>=0.3.0",
+    "toyaikit>=0.0.11",
+]
+
+[project.scripts]
+llm-zoomcamp = "llm_zoomcamp:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
