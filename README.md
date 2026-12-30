@@ -12,7 +12,7 @@ retrieval systems and AI engineering.
 | Module | Status |
 |--------|--------|
 | Module 1 - Agentic RAG | Completed |
-| Module 2 - Retrieval and Search | Upcoming |
+| Module 2 - Vector Search | Completed |
 
 ## Module 1 - Agentic RAG
 
@@ -95,3 +95,39 @@ https://github.com/DataTalksClub/llm-zoomcamp
 
 This repository documents my personal learning journey
 and implementations.
+
+## Module 2 - Vector Search
+
+Status: Completed
+
+### Topics Covered
+
+- Keyword search vs semantic search
+- Text embeddings
+- Sentence Transformers
+- all-MiniLM-L6-v2
+- Cosine similarity
+- Vector search with NumPy
+- Vector search with Minsearch
+- Vector-based RAG
+- Persistent vector search with SQLite
+- Approximate Nearest Neighbor (ANN) search
+- PostgreSQL and pgvector
+- HNSW indexing
+- Docker-based database setup
+- ONNX Runtime
+- Hybrid search
+- Reciprocal Rank Fusion (RRF)
+
+### Additional Technologies
+
+- NumPy
+- Sentence Transformers
+- ONNX Runtime
+- PostgreSQL
+- pgvector
+- Psycopg
+- Docker
+
+Course material:
+https://datatalks.club/courses/llm-zoomcamp/02-vector-search

@@ -26,3 +26,17 @@ __pycache__/
 # Miscellaneous
 *.log
 .DS_Store
+
+*.db*
+
+# Vector search artifacts
+*.onnx
+*.onnx_data
+*.npy
+*.npz
+*.safetensors
+*.pt
+*.pth
+*.sqlite
+*.sqlite3
+.cache/
