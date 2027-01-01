@@ -131,3 +131,18 @@ Status: Completed
 
 Course material:
 https://datatalks.club/courses/llm-zoomcamp/02-vector-search
+
+## Module 3 — AI Orchestration with Kestra
+
+**Status: Completed**
+
+- AI Copilot and context engineering
+- Document-based and web-search-based RAG
+- Autonomous AI agents
+- MCP tool integration
+- Multi-agent research systems
+- Token monitoring and workflow observability
+
+**Stack:** Kestra, Docker, PostgreSQL, Gemini, Tavily, MCP
+
+[View Module 3 implementation](./03-orchestration/)

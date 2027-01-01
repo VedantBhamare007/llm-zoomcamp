@@ -1,9 +1,3 @@
-.venv
-.env
-faq.db*
-*.db
-*.db-shm
-*db-wal
 # Environment and secrets
 .env
 .env.*
@@ -26,8 +20,6 @@ __pycache__/
 # Miscellaneous
 *.log
 .DS_Store
-
-*.db*
 
 # Vector search artifacts
 *.onnx
